@@ -1,0 +1,450 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05576408C2F4549894F3EB70 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C625246AB7CF4266AA62341D /* RootTabView.swift */; };
+		14AE5BD710D494649890773F /* ProgressDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63CB6A1172BFB4022FE2DA9 /* ProgressDashboardView.swift */; };
+		2A3E851F4413F0B439A34D8C /* Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F5F3FC7EAF902BFE638C57 /* Client.swift */; };
+		2B7202F963D51F403BE6B1D8 /* ClientsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73FD09E35CBF330F65A06E6 /* ClientsListView.swift */; };
+		35A324100DA6CAAD12B7C246 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CAF0799E89AC4A836B3EDF6 /* SampleData.swift */; };
+		35E8ECC11034DFE27F47ED40 /* LabeledTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9177DC2E22B84905144DB4E /* LabeledTextField.swift */; };
+		400BF880DEC14DF57381B636 /* CoachLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13F472A124A461599AC6EA11 /* CoachLogApp.swift */; };
+		5008937DF08AA66B3881A487 /* ClientEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB7DBAEC40885FDDE245C784 /* ClientEditView.swift */; };
+		6DA392A2337EA3890DE9DABB /* Gender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00406E22AA75FBFA925A365D /* Gender.swift */; };
+		7670473F3737D6E70657DEC3 /* ComingSoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA531FDEE31EE398390E6DE /* ComingSoonView.swift */; };
+		7E220B2B8BCDB31B3F9724ED /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364FA948DBE5041A0EBCEEC0 /* HistoryView.swift */; };
+		92FE9729C3529AE8ABDEE15C /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CA15BF16686A8BCE93D28D4 /* Theme.swift */; };
+		9F6D44CD33ADC338287709C1 /* ClientRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466C88D1B3D5D3FE0BAAA673 /* ClientRowView.swift */; };
+		CDD6D393EED8ECE7B3FB343D /* ExercisesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC56893665D26AC7BDCB1AAD /* ExercisesView.swift */; };
+		A1000000000000000000B001 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000E001 /* Exercise.swift */; };
+		A1000000000000000000B002 /* ExerciseCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000E002 /* ExerciseCardView.swift */; };
+		A1000000000000000000B003 /* ExerciseEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000E003 /* ExerciseEditView.swift */; };
+		A1000000000000000000B004 /* IconPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000E004 /* IconPickerView.swift */; };
+		A1000000000000000000B005 /* ExerciseLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000E005 /* ExerciseLibrary.swift */; };
+		CEAFFEFE7BC47C970806CA01 /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7514B1ADF005A2E5BECBF04 /* AvatarView.swift */; };
+		F08AB44ACEAA549CABB30443 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E9C7AABF08178AA99947B47 /* Color+Hex.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00406E22AA75FBFA925A365D /* Gender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gender.swift; sourceTree = "<group>"; };
+		0CA15BF16686A8BCE93D28D4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		13F472A124A461599AC6EA11 /* CoachLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachLogApp.swift; sourceTree = "<group>"; };
+		1EA70AAA2FEDA02B00AA1421 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		364FA948DBE5041A0EBCEEC0 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		466C88D1B3D5D3FE0BAAA673 /* ClientRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientRowView.swift; sourceTree = "<group>"; };
+		4EA531FDEE31EE398390E6DE /* ComingSoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComingSoonView.swift; sourceTree = "<group>"; };
+		8E9C7AABF08178AA99947B47 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		90F5F3FC7EAF902BFE638C57 /* Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Client.swift; sourceTree = "<group>"; };
+		9CAF0799E89AC4A836B3EDF6 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		AB7DBAEC40885FDDE245C784 /* ClientEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientEditView.swift; sourceTree = "<group>"; };
+		B7514B1ADF005A2E5BECBF04 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		B9177DC2E22B84905144DB4E /* LabeledTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabeledTextField.swift; sourceTree = "<group>"; };
+		BC56893665D26AC7BDCB1AAD /* ExercisesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExercisesView.swift; sourceTree = "<group>"; };
+		A1000000000000000000E001 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		A1000000000000000000E002 /* ExerciseCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseCardView.swift; sourceTree = "<group>"; };
+		A1000000000000000000E003 /* ExerciseEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseEditView.swift; sourceTree = "<group>"; };
+		A1000000000000000000E004 /* IconPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconPickerView.swift; sourceTree = "<group>"; };
+		A1000000000000000000E005 /* ExerciseLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibrary.swift; sourceTree = "<group>"; };
+		C625246AB7CF4266AA62341D /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		C63CB6A1172BFB4022FE2DA9 /* ProgressDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressDashboardView.swift; sourceTree = "<group>"; };
+		E070C8F2115A5DB80ED113F4 /* CoachLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoachLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F73FD09E35CBF330F65A06E6 /* ClientsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientsListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		005EE91A6BEA6287CE899484 /* Clients */ = {
+			isa = PBXGroup;
+			children = (
+				AB7DBAEC40885FDDE245C784 /* ClientEditView.swift */,
+				466C88D1B3D5D3FE0BAAA673 /* ClientRowView.swift */,
+				F73FD09E35CBF330F65A06E6 /* ClientsListView.swift */,
+			);
+			path = Clients;
+			sourceTree = "<group>";
+		};
+		0226D89CDEA3A3133069462D = {
+			isa = PBXGroup;
+			children = (
+				73D3CF3C53B6CAB31D520AF7 /* CoachLog */,
+				B5BC51185E4E477619EEFC36 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A49D85693C8A4AFEB9FD132 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				364FA948DBE5041A0EBCEEC0 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		1973A857434238752C7BF22B /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				8E9C7AABF08178AA99947B47 /* Color+Hex.swift */,
+				0CA15BF16686A8BCE93D28D4 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		29A88DAD9D1EE08B280519BA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				90F5F3FC7EAF902BFE638C57 /* Client.swift */,
+				A1000000000000000000E001 /* Exercise.swift */,
+				00406E22AA75FBFA925A365D /* Gender.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		51D8C2A96277AF0E825B13BB /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B7514B1ADF005A2E5BECBF04 /* AvatarView.swift */,
+				4EA531FDEE31EE398390E6DE /* ComingSoonView.swift */,
+				B9177DC2E22B84905144DB4E /* LabeledTextField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		668D8B2AC5A58EC59D0AEF88 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000E002 /* ExerciseCardView.swift */,
+				A1000000000000000000E003 /* ExerciseEditView.swift */,
+				BC56893665D26AC7BDCB1AAD /* ExercisesView.swift */,
+				A1000000000000000000E004 /* IconPickerView.swift */,
+			);
+			path = Exercises;
+			sourceTree = "<group>";
+		};
+		73D3CF3C53B6CAB31D520AF7 /* CoachLog */ = {
+			isa = PBXGroup;
+			children = (
+				1EA70AAA2FEDA02B00AA1421 /* Info.plist */,
+				FCC868BD0F0FD1A535A3B3BD /* App */,
+				51D8C2A96277AF0E825B13BB /* Components */,
+				1973A857434238752C7BF22B /* DesignSystem */,
+				D8B8D2252F57EDC5C26405DB /* Features */,
+				29A88DAD9D1EE08B280519BA /* Models */,
+				E9B9EDB15BCE0142F1EE0B75 /* Support */,
+			);
+			path = CoachLog;
+			sourceTree = "<group>";
+		};
+		B5BC51185E4E477619EEFC36 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E070C8F2115A5DB80ED113F4 /* CoachLog.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8B8D2252F57EDC5C26405DB /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				005EE91A6BEA6287CE899484 /* Clients */,
+				668D8B2AC5A58EC59D0AEF88 /* Exercises */,
+				0A49D85693C8A4AFEB9FD132 /* History */,
+				F18E24A24943B467669438E5 /* Progress */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E9B9EDB15BCE0142F1EE0B75 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000E005 /* ExerciseLibrary.swift */,
+				9CAF0799E89AC4A836B3EDF6 /* SampleData.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		F18E24A24943B467669438E5 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				C63CB6A1172BFB4022FE2DA9 /* ProgressDashboardView.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		FCC868BD0F0FD1A535A3B3BD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				13F472A124A461599AC6EA11 /* CoachLogApp.swift */,
+				C625246AB7CF4266AA62341D /* RootTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EF59FA1848FAB7B23780F138 /* CoachLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECCB23DA1D12DB86A8910EC2 /* Build configuration list for PBXNativeTarget "CoachLog" */;
+			buildPhases = (
+				92096416858C9D32977AF895 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoachLog;
+			packageProductDependencies = (
+			);
+			productName = CoachLog;
+			productReference = E070C8F2115A5DB80ED113F4 /* CoachLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9259CFFB6CA7FF00473A4994 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 97FABC700EE3EEE16EA53BA3 /* Build configuration list for PBXProject "CoachLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0226D89CDEA3A3133069462D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B5BC51185E4E477619EEFC36 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EF59FA1848FAB7B23780F138 /* CoachLog */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		92096416858C9D32977AF895 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEAFFEFE7BC47C970806CA01 /* AvatarView.swift in Sources */,
+				2A3E851F4413F0B439A34D8C /* Client.swift in Sources */,
+				5008937DF08AA66B3881A487 /* ClientEditView.swift in Sources */,
+				9F6D44CD33ADC338287709C1 /* ClientRowView.swift in Sources */,
+				2B7202F963D51F403BE6B1D8 /* ClientsListView.swift in Sources */,
+				400BF880DEC14DF57381B636 /* CoachLogApp.swift in Sources */,
+				F08AB44ACEAA549CABB30443 /* Color+Hex.swift in Sources */,
+				7670473F3737D6E70657DEC3 /* ComingSoonView.swift in Sources */,
+				CDD6D393EED8ECE7B3FB343D /* ExercisesView.swift in Sources */,
+				A1000000000000000000B001 /* Exercise.swift in Sources */,
+				A1000000000000000000B002 /* ExerciseCardView.swift in Sources */,
+				A1000000000000000000B003 /* ExerciseEditView.swift in Sources */,
+				A1000000000000000000B004 /* IconPickerView.swift in Sources */,
+				A1000000000000000000B005 /* ExerciseLibrary.swift in Sources */,
+				6DA392A2337EA3890DE9DABB /* Gender.swift in Sources */,
+				7E220B2B8BCDB31B3F9724ED /* HistoryView.swift in Sources */,
+				35E8ECC11034DFE27F47ED40 /* LabeledTextField.swift in Sources */,
+				14AE5BD710D494649890773F /* ProgressDashboardView.swift in Sources */,
+				05576408C2F4549894F3EB70 /* RootTabView.swift in Sources */,
+				35A324100DA6CAAD12B7C246 /* SampleData.swift in Sources */,
+				92FE9729C3529AE8ABDEE15C /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6BE8614EBB6C86B5BCE64F96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CoachLog/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Used to set a client's profile photo.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.coachlog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8BB140ED2B495D3BA3D2BF51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C6C5B060BB86FF12C5CA5F2D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FF75AA158E29F246E62C44E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CoachLog/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Used to set a client's profile photo.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.coachlog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		97FABC700EE3EEE16EA53BA3 /* Build configuration list for PBXProject "CoachLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6C5B060BB86FF12C5CA5F2D /* Debug */,
+				8BB140ED2B495D3BA3D2BF51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ECCB23DA1D12DB86A8910EC2 /* Build configuration list for PBXNativeTarget "CoachLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF75AA158E29F246E62C44E4 /* Debug */,
+				6BE8614EBB6C86B5BCE64F96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9259CFFB6CA7FF00473A4994 /* Project object */;
+}
